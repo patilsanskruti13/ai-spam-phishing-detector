@@ -1,0 +1,252 @@
+[
+    {
+        "type": "qr",
+        "content": "upi://pay?pa=sanskrutip03@oksbi&pn=Sanskruti%20Narendra%20Patil&aid=uGICAgIDfva_GTg",
+        "result": "ham"
+    },
+    {
+        "type": "qr",
+        "content": null,
+        "result": "Invalid QR"
+    },
+    {
+        "type": "qr",
+        "content": null,
+        "result": "Invalid QR"
+    },
+    {
+        "type": "qr",
+        "content": "http://www.matthews.com.au",
+        "result": "legitimate"
+    },
+    {
+        "type": "sms",
+        "content": "Yay! Your pending data loan has been waived. Top-up with a data pack now to continue using data. Explore packs on Airtel Thanks App now https://i.airtel.in/Dataloanwaiver",
+        "result": "spam"
+    },
+    {
+        "type": "url",
+        "content": "https://github.com/poojashedge10",
+        "result": "legitimate"
+    },
+    {
+        "type": "sms",
+        "content": "Data pack Expired on 13-Mar-26 19:46 Hrs ! Pack Name : MRP 39 Jio Number : 9637471090 Recharge using MyJio and enjoy zero convenience charges on all recharges. To BUY data pack - http://tiny.jio.com/dbuydatapack",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "\r\nRecruitment MKCL <recruitment@mkcl.org>\r\nWed, Feb 25, 5:30\u202fPM\r\nto me\r\n\r\nDear SANSKRUTI  PATIL,\r\n\r\nCongratulations!\r\n\r\nWe are pleased to inform you that you have been shortlisted for Stage II of the MKCL Recruitment Process for Project Trainees 2026 based on your performance in Stage I.\r\n\r\nYour Stage I Score: 96\r\n\r\nTo proceed further, we request you to kindly complete the Google Form shared below and upload all the required documents in the respective sections of the form: https://forms.gle/iF7P2rCzwN5iCC9F8\r\n\r\nPlease upload the following documents (PDF format, maximum 10 MB per file as specified in the form):\r\n\r\n10th Marksheet\r\n10th Certificate\r\n12th Marksheet\r\n12th Certificate\r\nGraduation Marksheets (all semesters)\r\nGraduation Certificate\r\nPost-Graduation Marksheets (if applicable)\r\nPost-Graduation Certificate (if applicable)\r\nResume in MKCL Template\r\nAadhar Card\r\nPAN Card\r\nExperience Certificates from previous companies (if applicable)\r\nAdditionally, please confirm your availability to appear for Stage II by replying to this email on or before Friday February 27, 2026, by 5:00 PM. Your confirmation is mandatory to secure your participation in the next stage of the selection process.\r\n\r\nUpon receiving your confirmation and successful verification of your submitted documents, we will share further details regarding the schedule, venue/format, and other instructions for Stage II.\r\n\r\nWe congratulate you once again and look forward to your prompt response.\r\n\r\n \r\n\r\nBest Regards,\r\nTeam HRD\r\nMaharashtra Knowledge Corporation Limited (MKCL)\r\nrecruitment@mkcl.org\r\n\r\n \r\n\r\n",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "\r\nRecruitment MKCL <recruitment@mkcl.org>\r\nWed, Feb 25, 5:30\u202fPM\r\nto me\r\n\r\nDear SANSKRUTI  PATIL,\r\n\r\nCongratulations!\r\n\r\nWe are pleased to inform you that you have been shortlisted for Stage II of the MKCL Recruitment Process for Project Trainees 2026 based on your performance in Stage I.\r\n\r\nYour Stage I Score: 96\r\n\r\nTo proceed further, we request you to kindly complete the Google Form shared below and upload all the required documents in the respective sections of the form: https://forms.gle/iF7P2rCzwN5iCC9F8\r\n\r\nPlease upload the following documents (PDF format, maximum 10 MB per file as specified in the form):\r\n\r\n10th Marksheet\r\n10th Certificate\r\n12th Marksheet\r\n12th Certificate\r\nGraduation Marksheets (all semesters)\r\nGraduation Certificate\r\nPost-Graduation Marksheets (if applicable)\r\n",
+        "result": "spam"
+    },
+    {
+        "type": "qr",
+        "content": "http://www.matthews.com.au",
+        "result": "legitimate"
+    },
+    {
+        "type": "sms",
+        "content": "Data pack Expired on 13-Mar-26 19:46 Hrs !\r\nPack Name : MRP 39\r\nJio Number : 9637471090\r\nRecharge using MyJio and enjoy zero convenience charges on all recharges.\r\nTo BUY data pack - http://tiny.jio.com/dbuydatapack",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "Data pack Expired on 13-Mar-26 19:46 Hrs !\r\nPack Name : MRP 39\r\nJio Number : 9637471090\r\nRecharge using MyJio and enjoy zero convenience charges on all recharges.\r\nTo BUY data pack - http://tiny.jio.com/dbuydatapack",
+        "result": "ham"
+    },
+    {
+        "type": "sms",
+        "content": "Data usage Alert!\r\n50% of your daily data used as of 02-Mar-26 16:31\r\nJio Number: 9637471090\r\nDaily Quota: 1.50 GB\r\nFor data saving tips: http://tiny.jio.com/Savingasm\r\nTrack your data balance and usage: http://tiny.jio.com/mobileData usage Alert!\r\n50% of your daily data used as of 02-Mar-26 16:31\r\nJio Number: 9637471090\r\nDaily Quota: 1.50 GB\r\nFor data saving tips: http://tiny.jio.com/Savingasm\r\nTrack your data balance and usage: http://tiny.jio.com/mobile",
+        "result": "ham"
+    },
+    {
+        "type": "sms",
+        "content": "Want to check if your mobile is genuine? Download Sanchar Saathi to check : Android : https://t.jio/ISATHI/MWxHL9 iOS : https://t.jio/ISATHI/ios Dept of Telecom, Govt of India",
+        "result": "ham"
+    },
+    {
+        "type": "sms",
+        "content": "Recharge Successful !\r\nPlan Name : 19.0\r\nJio Number : 9637471090\r\nEntitlement : \r\nBenefits: Unlimited Data (1GB 4G/5G Data, thereafter unlimited at 64Kbps). Validity: 1Day\r\nTransaction ID : 2115782239168\r\nView plan details - https://www.jio.com/dl/my_plans\r\nYou can check usage details for this recharge by clicking https://www.jio.com/dl/statement\r\nShare your recent recharge experience with us - https://www.jio.com/selfcare/survey/?uid=686353e0-9c75-416f-8e90-712983f1d6e6&lang=en&source=JIO.COM&custid=2115782239168",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "What if upgrading your skills also meant getting rewarded?\r\n\r\nThrough the Government-backed FutureSkills Prime initiative by Nasscom, you can complete up to 5 IBM Global Certifications in emerging technologies and receive \u20b91050 cashback per certification. \r\n\r\n \r\n\r\nTHE ESSENTIALS \r\n\r\nExam Fee: \u20b92100 per certification \r\n\r\nYour Refund: \u20b91050 (credited to your bank account) \r\n\r\nLimit: Up to 5 certifications allowed \r\n\r\n \r\n\r\nUPGRADE YOUR SKILLS IN HIGH-DEMAND DOMAINS LIKE \r\n\r\n\u00b7   Artificial Intelligence Fundamentals \r\n\r\n\u00b7   Generative AI Essentials \r\n\r\n\u00b7   Python for Data Science \r\n\r\n\u00b7   Machine Learning using Python \r\n\r\n\u00b7   Data Analysis with Python \r\n\r\n\u00b7   SQL & Relational Database \r\n\r\n\u00b7   Cybersecurity Fundamentals \r\n\r\n\u00b7   Cloud Essentials \r\n\r\n\u00b7   Internet of Things \r\n\r\n\u00b7   Blockchain Foundation\r\n\r\nWHO CAN APPLY? \r\n\r\n\u00b7   Indian citizens (16+) \r\n\r\n\u00b7   Students | Freshers | Working professionals \r\n\r\n\u00b7   Valid bank account required \r\n\r\n \r\n\r\nHOW IT WORKS \r\n\r\nRegister: Sign up on FutureSkills Prime and apply for the Government incentive. \r\n\r\nSelect & Pay: Choose your IBM certification(s) and pay the \u20b92100 fee. \r\n\r\nCertify: Clear your exam and apply for the incentive on your dashboard. \r\n\r\nEarn: Receive your cashback directly in your bank account within 30 days. \r\n\r\n \r\n\r\nYour career deserves a global edge. Let\u2019s get you certified.\r\n\r\n\r\nRegister now",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "Dear UPI user A/C X9664 debited by 66.00 on date 02Mar26 trf to SACHIN RAVINDRA Refno 835229135762 If not u? call-1800111109 for other services-18001234-SBI",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "DAILY DATA USAGE ALERT!\r\n50% of daily data used as on 22-May-25 17:47 !\r\nJio Number : 9637471090 \r\nDaily Data quota as per plan : 1.50 GB \r\nFor data saving tips, watch this video : http://tiny.jio.com/Savingtips",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "DAILY DATA USAGE ALERT!\r\n50% of daily data used as on 22-May-25 17:47 !\r\nJio Number : 9637471090 \r\nDaily Data quota as per plan : 1.50 GB \r\n",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "DAILY DATA USAGE ALERT!\r\n50% of daily data used as on 22-May-25 17:47 !\r\nJio Number : 9637471090 \r\nDaily Data quota as per plan : 1.50 GB \r\nFor data saving tips, watch this video : http://tiny.jio.com/Savingtips",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "DAILY DATA USAGE ALERT!\r\n50% of daily data used as on 22-May-25 17:47 !\r\nJio Number : 9637471090 \r\nDaily Data quota as per plan : 1.50 GB \r\nFor data saving tips, watch this video : http://tiny.jio.com/Savingtips",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "hii , how are you?\r\n",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Congratulations! You won $1,000,000\r\n\r\nDear Winner,\r\n\r\nYou have been selected as the lucky winner of our international lottery. \r\nTo claim your prize of $1,000,000 please send your bank details and contact information immediately.\r\n\r\nCongratulations once again!\r\n\r\nRegards,\r\nLottery Promotion Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "4 jobs that you haven't applied yet but others are applying",
+        "result": "ham"
+    },
+    {
+        "type": "url",
+        "content": "https://github.com/poojashedge10",
+        "result": "legitimate"
+    },
+    {
+        "type": "url",
+        "content": "https://github.com/poojashedge10",
+        "result": "legitimate"
+    },
+    {
+        "type": "sms",
+        "content": "Dear Customer, your card has been locked. Call us immediately at 8756473809",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Dear Customer, Your account has been locked due to multiple failed login attempts. Click here to verify your identity and unlock your account immediately: [Suspicious Link]",
+        "result": "spam"
+    },
+    {
+        "type": "url",
+        "content": "https://www.linkedin.com/in/sanskruti-narendra-patil-647695256/",
+        "result": "legitimate"
+    },
+    {
+        "type": "url",
+        "content": "https://www.linkedin.com/in/sanskruti-narendra-patil-647695256/",
+        "result": "legitimate"
+    },
+    {
+        "type": "url",
+        "content": "https://colab.research.google.com/drive/150vq_fWETTC8vXMyl4rTXI9Q8xZRoML9#scrollTo=Fui14ngLnlht",
+        "result": "legitimate"
+    },
+    {
+        "type": "url",
+        "content": "https://github.com/poojashedge10",
+        "result": "phishing"
+    },
+    {
+        "type": "sms",
+        "content": "hey , what's up?\r\n",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Delivery Failed \u2013 Action Required Dear Customer, Your parcel delivery has failed due to incorrect address information. Please update your address immediately here: http://courier-update-address-verify.com If not updated within 24 hours, your parcel will be returned. Courier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "Subject: Delivery Failed \u2013 Action Required Dear Customer, Your parcel delivery has failed due to incorrect address information. Please update your address immediately here: http://courier-update-address-verify.com If not updated within 24 hours, your parcel will be returned. Courier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Delivery Failed \u2013 Action Required Dear Customer, Your parcel delivery has failed due to incorrect address information. Please update your address immediately here: http://courier-update-address-verify.com If not updated within 24 hours, your parcel will be returned. Courier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Delivery Failed \u2013 Action Required Dear Customer, Your parcel delivery has failed due to incorrect address information. Please update your address immediately here: http://courier-update-address-verify.com If not updated within 24 hours, your parcel will be returned. Courier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Delivery Failed \u2013 Action Required Dear Customer, Your parcel delivery has failed due to incorrect address information. Please update your address immediately here: http://courier-update-address-verify.com If not updated within 24 hours, your parcel will be returned. Courier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "sms",
+        "content": "hii , how are you?\r\n",
+        "result": "ham"
+    },
+    {
+        "type": "qr",
+        "content": "http://www.matthews.com.au",
+        "result": "legitimate"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Order Confirmation \u2013 #458921 Dear Customer, Thank you for your purchase. Your order #458921 has been successfully placed and is being processed. You will receive a shipping confirmation once your order is dispatched. Thank you for shopping with us. Support Team",
+        "result": "ham"
+    },
+    {
+        "type": "qr",
+        "content": "http://www.matthews.com.au",
+        "result": "legitimate"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Order Confirmation \u2013 #458921\r\n\r\nDear Customer,\r\n\r\nThank you for your purchase. Your order #458921 has been successfully placed and is being processed.\r\n\r\nYou will receive a shipping confirmation once your order is dispatched.\r\n\r\nThank you for shopping with us.\r\n\r\nSupport Team",
+        "result": "ham"
+    },
+    {
+        "type": "email",
+        "content": "Subject: Delivery Failed \u2013 Action Required\r\n\r\nDear Customer,\r\n\r\nYour parcel delivery has failed due to incorrect address information.\r\n\r\nPlease update your address immediately here:\r\n\r\nhttp://courier-update-address-verify.com\r\n\r\nIf not updated within 24 hours, your parcel will be returned.\r\n\r\nCourier Service Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Subject: URGENT: Your Bank Account Has Been Suspended\r\n\r\nDear Customer,\r\n\r\nDue to suspicious activity, your bank account has been temporarily suspended.\r\n\r\nTo reactivate your account immediately, click the secure link below:\r\n\r\nhttp://secure-bank-verification-login-update.com\r\n\r\nFailure to verify within 12 hours will permanently block your account.\r\n\r\nBank Security Team",
+        "result": "spam"
+    },
+    {
+        "type": "email",
+        "content": "Don\u2019t Miss Out! 1 Day Left for ISB&M PGDM Admissions",
+        "result": "ham"
+    },
+    {
+        "type": "qr",
+        "content": "http://www.matthews.com.au",
+        "result": "legitimate"
+    },
+    {
+        "type": "sms",
+        "content": "DAILY DATA USAGE ALERT!\r\n50% of daily data used as on 22-May-25 17:47 !\r\nJio Number : 9637471090 \r\nDaily Data quota as per plan : 1.50 GB ",
+        "result": "ham"
+    },
+    {
+        "type": "url",
+        "content": "https://www.axisbank.com",
+        "result": "legitimate"
+    },
+    {
+        "type": "url",
+        "content": "https://www.amazon.in",
+        "result": "legitimate"
+    }
+]

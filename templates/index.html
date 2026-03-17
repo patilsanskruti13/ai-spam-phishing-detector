@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Spam & Phishing Detector</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<script>
+
+function toggleInput(){
+
+    let type = document.getElementById("type").value;
+    let textBox = document.getElementById("textBox");
+    let fileBox = document.getElementById("fileBox");
+    let textarea = document.getElementById("content");
+
+    if(type === "qr"){
+        textBox.style.display = "none";
+        fileBox.style.display = "block";
+    }
+    else{
+        textBox.style.display = "block";
+        fileBox.style.display = "none";
+    }
+
+    if(type === "email"){
+        textarea.placeholder = "Enter your Email";
+    }
+    else if(type === "sms"){
+        textarea.placeholder = "Enter your SMS";
+    }
+    else if(type === "url"){
+        textarea.placeholder = "Enter URL";
+    }
+
+    textarea.value = "";
+    document.querySelector("input[name='qr_image']").value = "";
+
+    let resultBox = document.getElementById("resultBox");
+    if(resultBox){
+        resultBox.style.display = "none";
+    }
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>History</h2>
+
+{% for item in history %}
+
+<div class="history-item">
+
+<p><b>{{ item.type }}</b></p>
+
+<p>{{ item.content }}</p>
+
+<p class="{{ item.result }}">{{ item.result }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+
+<!-- MAIN -->
+
+<div class="main">
+
+<h1>AI Spam & Phishing Detector</h1>
+
+<form method="POST" enctype="multipart/form-data">
+
+<select name="type" id="type" onchange="toggleInput()">
+
+<option value="email" {% if selected_type == "email" %}selected{% endif %}>📧 Email</option>
+
+<option value="sms" {% if selected_type == "sms" %}selected{% endif %}>📱 SMS</option>
+
+<option value="url" {% if selected_type == "url" %}selected{% endif %}>🔗 URL</option>
+
+<option value="qr" {% if selected_type == "qr" %}selected{% endif %}>📷 QR Code</option>
+
+</select>
+
+<br><br>
+
+<!-- TEXT INPUT -->
+
+<div id="textBox">
+
+<textarea
+id="content"
+name="content"
+placeholder="Enter text here">{{ request.form.get('content','') }}</textarea>
+
+</div>
+
+
+<!-- FILE INPUT -->
+
+<div id="fileBox" style="display:none;">
+
+<input type="file" name="qr_image">
+
+</div>
+
+
+<br><br>
+
+<button type="submit">Check</button>
+
+</form>
+
+
+<!-- RESULT -->
+
+<div id="resultBox">
+
+{% if decoded %}
+<p><b>Decoded QR:</b> {{ decoded }}</p>
+{% endif %}
+
+{% if prediction %}
+<h2 class="{{ prediction }}">Result: {{ prediction }}</h2>
+{% endif %}
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
